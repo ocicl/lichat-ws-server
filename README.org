@@ -4,7 +4,7 @@ A simple WebSocket server implementation for lichat.
 
 |---------+---------------------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/lichat-ws-server.git |
-| commit  | ca5abb4                                                 |
+| commit  | f1b0c0e                                                 |
 | systems | lichat-ws-server                                        |
 |---------+---------------------------------------------------------|
    
